@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#173e35"><meta name="description" content="Un amigo secreto presencial, privado y sin cuentas.">
+  <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><title>Santa Secreto · El regalo es un misterio</title>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar"><a href="./" class="brand" aria-label="Santa Secreto"><span class="brand-mark" aria-hidden="true">✳</span><span>Santa<span class="brand-accent">Secreto</span><small>EL REGALO ES UN MISTERIO</small></span></a><button id="install" class="install" type="button" hidden><span aria-hidden="true">↓</span> Instalar</button></header>
+    <main id="app" tabindex="-1"></main>
+    <footer><span>Hecho para compartir, no para espiar.</span><button class="text-button" id="help" type="button">Ayuda e instalación</button></footer>
+  </div>
+  <dialog id="modal" aria-labelledby="modal-title"><div class="modal-content"><button class="close" id="modal-close" aria-label="Cerrar">×</button><h2 id="modal-title"></h2><div id="modal-body"></div><div class="modal-actions" id="modal-actions"></div></div></dialog>
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
